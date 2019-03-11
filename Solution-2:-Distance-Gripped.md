@@ -7,3 +7,5 @@ this has been implemented inside of the pick function.
                 `rospy.sleep(3)`
                 `self.gripper_close()`
 `rospy.sleep(1) `
+
+When a brick has failed to be picked, the gripper fully opens and there is a window of three seconds for a human operator to slide a brick into the open gripper. Baxter will check if a brick has been successfully been placed into its grasp two times before moving on with its motion plan.   
