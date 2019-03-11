@@ -25,7 +25,7 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >SUMMARY 
 >
 >EXPLANATION 
->- [x] Pick and Place Demo scripts -------- Jacob  
+>- [x] Pick and Place -------- Jacob  
 >- [ ] Editing the code to spawn the brick instead of a block -------- Hugo   
 >
 >CHALLENGES  
@@ -59,7 +59,7 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >SUMMARY
 >
 >EXPLANATION
->- [ ] Simultaneous Placement of Bricks (Multithreading) -------- Jacob
+>- [x] Dual arm -------- Jacob
 >
 >CHALLENGES
 >- [ ] Well Plan and Brick Positions for Dual Arm -------- Hugo/Omer
