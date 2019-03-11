@@ -4,12 +4,12 @@ The Baxter robot counts with a total of 3 in-built cameras (head, right-hand and
 
 For the image recognition algorithm, either the left or right-hand cameras can be used. In this project, we will use the **left-hand camera**.
 
-## Camera Body Definition
+## Camera Body Definition (URDF files)
 The camera body definitions can be found in the robot's URDF (Universal Robot Description Format) files. 
 
 You can access them by following the path:
 
-`home/grasping_ws/src/baxter_common/baxter_description/urdf/` 
+`home/grasping_ws/src/baxter_common/baxter_description/urdf/baxter_base/` 
 
 or typing: 
 
@@ -45,3 +45,14 @@ This file contains all the links and joints definitions for the robot, excluding
     <child link="left_hand_camera"/>
   </joint>
 ```
+
+## Camera Settings Definition (Gazebo files)
+You can access the Gazebo-specific sensor settings (e.g. camera texture format, image topic) by following the path:
+
+`home/grasping_ws/src/baxter_common/baxter_description/urdf/baxter_base/` 
+
+or typing: 
+
+`baxter_base.gazebo.xacro`
+
+In this script
