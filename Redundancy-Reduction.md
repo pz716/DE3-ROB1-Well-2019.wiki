@@ -1,0 +1,5 @@
+The baxter arm has a non-spherical wrist and shoulder and 3 kinematic offsets. Pieper's principle states that if a 6 dof robot has 3 consecutive coordinate frames meeting at the same origin, then an analytical solution is guaranteed to exist for the coupled nonlinear inverse pose kinematics problem. The negative of this principle is not guaranteed but highly likely, and any analytical solution that may exist would be extremely complicated.
+
+Therefore, numerical solutions must be used, with the most likely one used in the baxter robot being the Newton Raphson numerical inverse kinematics. Evidence for this includes the inaccuracy of about 1%, and the fact that sometimes the IK solver converges to an alternative solution (arm twisting more than 360 degrees and in unexpected ways).
+
+The robot IK solver has built in redundancy reduction, and this is because the Newton Raphson method employs the pseudo-inverse Jacobian in its calculation, which has the property that it minimises the joint angle changes if there are multiple solutions to get to a desired end effector pose.
