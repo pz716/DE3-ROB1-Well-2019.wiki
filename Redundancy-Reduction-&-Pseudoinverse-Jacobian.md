@@ -1,3 +1,5 @@
+# Redundancy Reduction & Pseudoinverse Jacobian
+
 In one trial to get the Franka Panda working, the pseudo-inverse inverse kinematics was used to calculate joint angles, which in itself is a method of redundancy reduction. It enabled the robot to move from one position to another in a 'reasonable' way, that is, it did not rotate extraneously to reach even a nearby position, but reached the position with minimal changes in joint angles.
 
 This was performed by first calculating the Jacobian in Matlab. We used the DH parameters to calculate the overall transformation matrix from which the end effector pose was retrieved to calculate the generalised Jacobian.
