@@ -30,4 +30,4 @@ Lines are calculated from the remaining 3 points' coordinates in order to form a
 `line1 = [centers[0,0]-centers[1,0], centers[0,1]-centers[1,1]]`  
 `line1len = math.sqrt((line1[0]**2)+(line1[1]**2))`  
 
-The 2nd longest line is found by removing the max and min values from a list of line lengths, this line is chosen as it is of known length and 
+The 2nd longest line is found by removing the max and min values from a list of line lengths, this line is chosen as it is of known length and enables us to create a scaling factor that converts pixels to meters. This will allow the algorithm to work regardless of vertical distance from the table, 
