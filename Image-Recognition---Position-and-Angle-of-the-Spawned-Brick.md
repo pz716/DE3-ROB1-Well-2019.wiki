@@ -15,11 +15,19 @@ The 'adaptive threshold' algorithm returns the edges detected inside the image.
         `bin_img = cv2.adaptiveThreshold(blur, 255, adapt_type, thresh_type, 11, 2) #11 is the size of the pixel  neighbourhood used to find the threshold value. 2 is the constant subtracted from the mean`   
 From here the 'houghlines' algorithm returns the lines of best fit between all the edge points. The lines are described in Hesse normal form to avoid infinite or zero gradients. The 'cv2.kmeans' algorithm is used to segment the lines into horizontal and vertical, as these are the intersections we are interested in. This is done by  multiplying the angle by 2 and comparing it to a unit circle.  
 `labels, centers = cv2.kmeans(pts, k, None, criteria, attempts, flags)[1:]`  
-Two further functions, 'intersections' and 'segmented_intersections' use linear algebra to solve the coordinates of each intersection between the segmented lines and arrange them in order.  
+Two further functions, 'intersections' and 'segmented_intersections' use linear algebra to solve the coordinates of each intersection between the segmented lines and arrange them in order. The coordinates of each intersection are plotted using 'matplotlib'.  
 ` A = np.array([`  
         `[np.cos(theta1), np.sin(theta1)],`  
         `[np.cos(theta2), np.sin(theta2)]`  
     `])`  
     `b = np.array([[rho1], [rho2]])`  
     `x0, y0 = np.linalg.solve(A, b)`  
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/corners.png)  
+The 'kmeans cluster' function is used to return 4 clusters of the intersections, which accurately correspond to the corners of the brick. One corner is discarded at random as this it is no longer required.  
+`kmeans = KMeans(n_clusters=4, random_state=0).fit(newintersections) #find and return 4 averaged clusters of coordinates`  
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/3%20corners.png)  
+Lines are calculated from the remaining 3 points' coordinates in order to form a right angled triangle. The length of each line is found using Pythagoras.
+`line1 = [centers[0,0]-centers[1,0], centers[0,1]-centers[1,1]]`  
+`line1len = math.sqrt((line1[0]**2)+(line1[1]**2))`  
 
+The 2nd longest line is found by removing the max and min values from a list of line lengths, this line is chosen as it is of known length and 
