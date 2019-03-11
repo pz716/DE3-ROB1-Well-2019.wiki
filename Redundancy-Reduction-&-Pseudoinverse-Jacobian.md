@@ -5,5 +5,5 @@ This was performed by first calculating the Jacobian in Matlab. We used the DH p
 The rest was done in python, using the iterative pseudo-inverse Jacobian method.
 
 
-Limitations
+# Limitations
 The method had severe limitations. It was impossible to control the orientation of the end effector as the Franka Panda robot has a non-spherical wrist. This means that the orientation and pose of the end effector cannot be decoupled, or in other words, independently controlled. This is suggested by Pieper's principle which states that if a 6 dof robot has 3 consecutive coordinate frames meeting at the same origin, then an analytical solution is guaranteed to exist for the coupled nonlinear inverse pose kinematics problem.
