@@ -1,7 +1,16 @@
 # Image Recognition - Position and Angle of the Spawned Brick
-After the image has been saved, it is read by the OpenCV using the 'imread' function before the object is passed to the 'brick_boi' (building orientation index) function. From here the image is processed into grayscale and blurred, before being cropped to remove the grippers from the image.   
+After the image has been saved, it is read by the OpenCV using the 'imread' function before the object is passed to the 'brick_boi' (building orientation index) function. From here the image is cropped to remove the grippers from view, before being processed into BGR colour-space, then desaturated and blurred.   
 `img = image[:, 216:481] #crop image to remove grippers from view`  
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/colour%20brick.png)  
 `img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB) #convert colourspace to RGB`  
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/bgr.png)  
 `gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) #desaturate image`  
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Blackwhite.png)  
 `blur = cv2.medianBlur(gray, 5) #blur image`  
-The 'adaptive threshold' algorithm returns the edges detected inside the image. From here the 'houghlines' algorithm returns the lines of best fit between all the edge points. The lines are described in Hesse normal form to avoid infinite or zero gradients.
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Blurred.png)  
+The 'adaptive threshold' algorithm returns the edges detected inside the image.  
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Figure_1.png  )
+`adapt_type = cv2.ADAPTIVE_THRESH_GAUSSIAN_C #threshold value is the weighted sum of neighborhood values where weights are a Gaussian window.`  
+        `thresh_type = cv2.THRESH_BINARY_INV #define threshold type, hard border between pixels`  
+        `bin_img = cv2.adaptiveThreshold(blur, 255, adapt_type, thresh_type, 11, 2) #11 is the size of the pixel  neighbourhood used to find the threshold value. 2 is the constant subtracted from the mean`  
+From here the 'houghlines' algorithm returns the lines of best fit between all the edge points. The lines are described in Hesse normal form to avoid infinite or zero gradients.
