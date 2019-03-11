@@ -31,7 +31,7 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >CHALLENGES  
 >- [ ] Correcting brick physics (CoM and friction) -------- Hugo  
 >- [ ] Gripper width -------- Pilar  
->- [ ] Stopping DENIRO's unwanted movement -------- Jacob  
+>- [ ] Gazebo Simulation Setup -------- Jacob  
 >
 >EXECUTION  
 >- [ ] Running demo in Gazebo -------- Ric  
