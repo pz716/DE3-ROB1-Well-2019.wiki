@@ -1,0 +1,6 @@
+## tf transform
+In tf library, there is a function that transforms roll pitch yaw to quaternions called "quaternion_from_euler". It takes in three angles in radians: roll, pitch, and yaw and convert it to the four dimensional quaternion array. For more information about how quaternions are calculated please visit: https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation
+
+## Usage
+Quaternion multiplication had to be applied to map the bricks' orientation to the gripper's orientation. This was done by callling the function(again from tf library) "quaternion_multiply". This function overlays the quaternion of the first input quaternion onto the second input quaternion which normalises the first input quaternion to the base frame of the second input quaternion. In other words, if the second input quaternion is R10 (R1 from origin) and the first input quaternion is R20 (R2 from origin), the output of quaternion multiplication would be R21 (R2 refereneced to R1). This was used in _utils.py_ as:
+`quaternion_multiply(quaternion_from_euler(0,0,-math.radians(angles[j] + i*(360/(2*bricks_per_layer)))),overhead_orientation)` for mapping the rotation of the bricks relative to the world frame to relative to the end-effector frame
