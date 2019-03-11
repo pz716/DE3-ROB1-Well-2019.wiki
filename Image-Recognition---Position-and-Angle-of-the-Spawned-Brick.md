@@ -9,10 +9,11 @@ After the image has been saved, it is read by the OpenCV using the 'imread' func
 `blur = cv2.medianBlur(gray, 5) #blur image`  
 ![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Blurred.png)  
 The 'adaptive threshold' algorithm returns the edges detected inside the image.  
-![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Figure_1.png)  
+  
 `adapt_type = cv2.ADAPTIVE_THRESH_GAUSSIAN_C #threshold value is the weighted sum of neighborhood values where weights are a Gaussian window.`  
         `thresh_type = cv2.THRESH_BINARY_INV #define threshold type, hard border between pixels`  
         `bin_img = cv2.adaptiveThreshold(blur, 255, adapt_type, thresh_type, 11, 2) #11 is the size of the pixel  neighbourhood used to find the threshold value. 2 is the constant subtracted from the mean`   
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Figure_1.png)  
 From here the 'houghlines' algorithm returns the lines of best fit between all the edge points. The lines are described in Hesse normal form to avoid infinite or zero gradients. The 'cv2.kmeans' algorithm is used to segment the lines into horizontal and vertical, as these are the intersections we are interested in. This is done by  multiplying the angle by 2 and comparing it to a unit circle.  
 `labels, centers = cv2.kmeans(pts, k, None, criteria, attempts, flags)[1:]`  
 Two further functions, 'intersections' and 'segmented_intersections' use linear algebra to solve the coordinates of each intersection between the segmented lines and arrange them in order. The coordinates of each intersection are plotted using 'matplotlib'.  
