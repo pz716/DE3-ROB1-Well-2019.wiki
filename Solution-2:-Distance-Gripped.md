@@ -1,0 +1,2 @@
+##Distance Gripped Check
+As a workaround from the force sensing issue, we instead checked the distance that the gripper had closed to see if Baxter had successfully picked up a brick. We know that the gripper can't close more than %60 if brick is in its grasp,   
