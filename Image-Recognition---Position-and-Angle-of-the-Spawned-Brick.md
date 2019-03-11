@@ -43,4 +43,5 @@ The 2 center points are plotted on top of the image and the plot is saved to the
 `plt.savefig(<filepath>)`  
 `im1=im1.resize((800,600),Image.BICUBIC) `  
 `im1.save(<filepath>)`  
-Finally the x error, y error and angular offset 
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/plot8.png)  
+Finally the x error, y error and angular offset are returned by the function. If the algorithm is unable to find any corners, the code has an exception to the returned error message and will return a string of zeros instead.
