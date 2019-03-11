@@ -1,10 +1,10 @@
 ## Initialisation
 
-`rospy.init_node("ik_pick_and_place_demo")` \
+`rospy.init_node("ik_pick_and_place_demo")` 
 
 start the node 
 
-`brick_locations = calculate_brick_locations()` \
+`brick_locations = calculate_brick_locations()` 
 
 call calculate_brick_locations funtions from utils to get a list of final brick locations
 
