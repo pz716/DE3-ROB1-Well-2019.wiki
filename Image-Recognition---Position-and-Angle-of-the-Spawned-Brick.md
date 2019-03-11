@@ -30,4 +30,9 @@ Lines are calculated from the remaining 3 points' coordinates in order to form a
 `line1 = [centers[0,0]-centers[1,0], centers[0,1]-centers[1,1]]`  
 `line1len = math.sqrt((line1[0]**2)+(line1[1]**2))`  
 
-The 2nd longest line is found by removing the max and min values from a list of line lengths, this line is chosen as it is of known length and enables us to create a scaling factor that converts pixels to meters. This will allow the algorithm to work regardless of vertical distance from the table, 
+The 2nd longest line is found by removing the max and min values from a list of line lengths, this line is chosen as it is of known length and enables us to create a scaling factor that converts pixels to meters. This will allow the algorithm to work regardless of the apparent size of the brick in the cameras frame, and could also be used to calculate the vertical distance between the camera and the gripper, but this was not necessary as the table was of known height. Arctan2 is used to calculate the angle of the line, giving us the angular offset that the gripper must rotate through to align itself with the brick.  
+`angle = np.arctan2(shortestline[0], shortestline[1])`  
+The center of the brick was found by taking the average of the 4 coordinates of the corners.  
+`averagecenters[0] = (centers4[0,0] + centers4[1,0]+ centers4[2,0]+ centers4[3,0])/4 #find center of brick (x coordinate)`  
+        `averagecenters[1] = (centers4[0,1] + centers4[1,1]+ centers4[2,1]+ centers4[3,1])/4 #find center of brick (y coordinate)`  
+
