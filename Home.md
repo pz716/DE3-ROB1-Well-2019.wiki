@@ -25,13 +25,13 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >SUMMARY 
 >
 >EXPLANATION 
->- [ ] Pick and Place Demo scripts -------- Jacob  
+>- [x] Pick and Place Demo scripts -------- Jacob  
 >- [ ] Editing the code to spawn the brick instead of a block -------- Hugo   
 >
 >CHALLENGES  
 >- [ ] Correcting brick physics (CoM and friction) -------- Hugo  
 >- [ ] Gripper width -------- Pilar  
->- [ ] Gazebo Simulation Setup -------- Jacob  
+>- [x] Gazebo Simulation Setup -------- Jacob  
 >
 >EXECUTION  
 >- [ ] Running demo in Gazebo -------- Ric  
@@ -44,7 +44,7 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >EXPLANATION
 >- [ ] Well Plan and Brick Positions for Single Arm -------- Hugo/Omer
 >- [ ] IK Motion Planning for Single Arm -------- Ryan
->- [ ] Quaternion - Mapping the cartesian space to the joint space / Finding the right quaternion -------- Jacob
+>- [x] Quaternion - Mapping the cartesian space to the joint space / Finding the right quaternion -------- Jacob
 >- [ ] Redundancy Reduction -------- Ryan
 >
 >CHALLENGES
