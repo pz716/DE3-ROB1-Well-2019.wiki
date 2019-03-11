@@ -98,3 +98,5 @@ In this script, the <gazebo> extension specifies an additional URDF property nee
     </sensor>
   </gazebo>
 ```
+It is important to emphasize the line containing the camera name, as it will be required in the next steps.
+`<cameraName>left_hand_camera</cameraName>`
