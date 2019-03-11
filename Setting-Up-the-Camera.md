@@ -5,9 +5,9 @@ The Baxter robot counts with a total of 3 in-built cameras (head, right-hand and
 For the image recognition algorithm, either the left or right-hand cameras can be used. In this project, we will use the **left-hand camera**.
 
 ## Camera Body Definition (URDF files)
-The camera body definitions can be found in the robot's URDF (Universal Robot Description Format) files. 
+The camera body definitions can be found in the robot's URDF (Universal Robot Description Format) files, where all the elements of the robot are defined. 
 
-You can access them by following the path:
+You can access the Baxter main URDF files by following the path:
 
 `home/grasping_ws/src/baxter_common/baxter_description/urdf/baxter_base/` 
 
@@ -55,4 +55,46 @@ or typing:
 
 `baxter_base.gazebo.xacro`
 
-In this script
+In this script, the <gazebo> extension specifies an additional URDF property needed for simulation purposes in Gazebo. The link and joint descriptions for the left-hand camera are found in:
+
+**Gazebo-Specific Properties** - Lines 136-173 in baxter_base.gazebo.xacro:
+```xacro  
+  <gazebo reference="left_hand_camera">
+    <sensor name="left_hand_camera" type="camera">
+      <update_rate>30.0</update_rate>
+      <camera name="left_hand_camera">
+        <pose>0.0 0.0 0.0 0.0 -1.570796327 1.570796327 </pose>
+        <horizontal_fov>1.3962634</horizontal_fov>
+        <image>
+          <width>800</width>
+          <height>800</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.02</near>
+          <far>300</far>
+        </clip>
+        <noise>
+          <type>gaussian</type>
+          <mean>0.0</mean>
+          <stddev>0.007</stddev>
+        </noise>
+      </camera>
+      <plugin filename="libgazebo_ros_camera.so" name="camera_controller">
+        <alwaysOn>true</alwaysOn>
+        <updateRate>0.0</updateRate>
+        <cameraName>left_hand_camera</cameraName>
+        <imageTopicName>image</imageTopicName>
+        <cameraInfoTopicName>camera_info</cameraInfoTopicName>
+        <frameName>left_hand_camera</frameName>
+        <hackBaseline>0.07</hackBaseline>
+        <distortionK1>0.0</distortionK1>
+        <distortionK2>0.0</distortionK2>
+        <distortionK3>0.0</distortionK3>
+        <distortionT1>0.0</distortionT1>
+        <distortionT2>0.0</distortionT2>
+        <robotNamespace>/cameras</robotNamespace>
+      </plugin>
+    </sensor>
+  </gazebo>
+```
