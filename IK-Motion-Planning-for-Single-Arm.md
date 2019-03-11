@@ -16,4 +16,4 @@ Therefore, we take an educated guess that numerical solutions must be used, with
 # Motion Planning
 Initially motion planning was done by first retracting from the current position (only z-movement), approaching the desired pose in a straight line, then servo-ing down (again, only z-movement) to the final position, as illustrated here:
 
-![octocat](a2ee64885fd94b183f1dce2af67a27a2.png) 
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/a2ee64885fd94b183f1dce2af67a27a2.png) 
