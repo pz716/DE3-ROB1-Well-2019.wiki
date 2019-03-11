@@ -38,7 +38,8 @@ The center of the brick was found by taking the average of the 4 coordinates of 
 
 The x and y error could then be found by subtracting the center of the image from the center of the brick, and multiplying it by the scaling factor.  
 `yerror = y_offset -(scalefactor * (averagecenters[0]- img.shape[1]/2)) #calculate x offset`  
-        xerror = x_offset - scalefactor * (averagecenters[1]- img.shape[0]/2)  #calculate y offset`  
+        `xerror = x_offset - scalefactor * (averagecenters[1]- img.shape[0]/2)  #calculate y offset`  
+
 The 2 center points are plotted on top of the image and the plot is saved to the computer before being resized and displayed on the robot's screen.
 `plt.savefig(<filepath>)`  
 `im1=im1.resize((800,600),Image.BICUBIC) `  
