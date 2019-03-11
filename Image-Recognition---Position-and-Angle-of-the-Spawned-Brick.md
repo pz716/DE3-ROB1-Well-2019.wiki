@@ -23,10 +23,10 @@ Two further functions, 'intersections' and 'segmented_intersections' use linear 
     `b = np.array([[rho1], [rho2]])`  
     `x0, y0 = np.linalg.solve(A, b)`  
 ![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/corners.png)  
-The 'kmeans cluster' function is used to return 4 clusters of the intersections, which accurately correspond to the corners of the brick. One corner is discarded at random as this it is no longer required.  
+The 'kmeans cluster' function is used to return 4 clusters of the intersections, which accurately correspond to the corners of the brick. One corner is discarded at random as this it is no longer required and the remaining 3 are plotted.  
 `kmeans = KMeans(n_clusters=4, random_state=0).fit(newintersections) #find and return 4 averaged clusters of coordinates`  
 ![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/3%20corners.png)  
-Lines are calculated from the remaining 3 points' coordinates in order to form a right angled triangle. The length of each line is found using Pythagoras.
+Lines are calculated from the remaining 3 points' coordinates in order to form a right angled triangle. The length of each line is found using Pythagoras.  
 `line1 = [centers[0,0]-centers[1,0], centers[0,1]-centers[1,1]]`  
 `line1len = math.sqrt((line1[0]**2)+(line1[1]**2))`  
 
