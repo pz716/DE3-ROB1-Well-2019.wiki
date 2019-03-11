@@ -1,1 +1,3 @@
+# Force Sensing
+
 The idea here is to use the in-built force sensing capabilities of the gripper to detect if the gripper has successfully gripped a brick. The problem is that the method that returns the force that the gripper is exerting is always 0, and this is most likely because the gripper only exerts a force during the closing function, while the method to return the force is executed outside of the closing function, and therefore does not detect the force in time.
