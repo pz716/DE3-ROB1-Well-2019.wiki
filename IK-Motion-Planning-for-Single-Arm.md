@@ -1,4 +1,4 @@
-#Inverse Kinematics
+# Inverse Kinematics
 Inverse kinematics is the problem of converting a desired pose into joint angles for all joints. We used the built in service:
 `from baxter_core_msgs.srv import (`
     `SolvePositionIK,`
@@ -13,7 +13,7 @@ The Baxter arm has a non-spherical wrist and shoulder and 3 kinematic offsets. P
 Therefore, we take an educated guess that numerical solutions must be used, with the most likely one used in the Baxter robot being the Newton Raphson numerical inverse kinematics. Evidence for this includes the inaccuracy of about 1%, and the fact that sometimes the IK solver converges to an alternative solution (arm twisting more than 360 degrees to reach a desired end effector position, and moves in unexpected ways).
 
 
-#Motion Planning
+# Motion Planning
 Initially motion planning was done by first retracting from the current position (only z-movement), approaching the desired pose in a straight line, then servo-ing down (again, only z-movement) to the final position, as illustrated here:
 
 ![octocat](a2ee64885fd94b183f1dce2af67a27a2.png) 
