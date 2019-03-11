@@ -3,7 +3,7 @@
 Welcome to our team's wiki!
 
 ## About the project
-DENIRO is a Baxter robot which belongs to the Design Engineering department at Imperial College London. This repository contains the code and documentation needed to understand how to build a well using image perception with DENIRO.
+DENIRO is a Baxter robot which belongs to the Design Engineering department at Imperial College London. This repository contains the code and documentation needed to understand how to build a well out of bricks using image perception with DENIRO.
 
 ## The Team
 - Hugo Hasted
