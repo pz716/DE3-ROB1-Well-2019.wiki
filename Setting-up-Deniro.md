@@ -16,6 +16,8 @@ to install them into ubuntu you will need type the following into the terminal
 3. Installing SciKit Learn `sudo apt-get install python-sklearn`
 4. MatPlotLib `python -m pip install -U pip` and then `python -m pip install -U matplotlib`
 
+If you encounter any errors due to using newer versions of Ubuntu please refer to the package websites for assistance. 
+
 ## Setting up and Connecting to Baxter
 To connect your laptop to Baxter you will need an ethernet port on your laptop. Baxter will have an ethernet cable on his right hand side.  
 
