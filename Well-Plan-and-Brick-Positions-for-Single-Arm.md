@@ -1,1 +1,0 @@
-A function was needed that would return the position and orientation for each brick within the structure. The script was set up so that the 
