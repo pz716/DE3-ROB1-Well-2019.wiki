@@ -18,7 +18,7 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >[[SUMMARY AND EXECUTION| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Summary-&-Execution]]
 >
 >EXPLANATION 
->- [ ] Pick and Place Demo scripts -------- Jacob  
+>- [ ] [[Pick and Place Demo scripts| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Pick-and-Place]]
 >- [ ] [[Spawning Bricks| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Bricks]]
 >
 >TROUBLESHOOTING  
@@ -31,15 +31,13 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >
 >EXPLANATION
 >- [ ] Motion Basics
->   - [ ] Well Structure for Single Arm -------- Hugo/Omer
->   - [ ] IK Motion Planning for Single Arm -------- Ryan
->   - [ ] Quaternion - Mapping the cartesian space to the joint space / Finding the right quaternion -------- Jacob
->   - [ ] Redundancy Reduction -------- Ryan
->- [x] Solving Overshooting when Moving to the Spawn Location -------- Ric
->- [x] Curvature in the Motion Planning -------- Ric
->- [x] Failure to Pick up a Brick and Recovery (Will just merge them both in one)
->   - [ ] Approach 1: Force Sensing -------- Ryan
->   - [ ] Approach 2: Gripper Distance -------- Ric
+>   - [ ] [[Well Structure for Single Arm| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Single-Arm]]
+>   - [ ] [[Inverse Kinematics & Motion Planning| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Inverse-Kinematics-&-Motion-Planning]]
+>   - [ ] [[Quaternion| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Quaternion]]
+>   - [ ] [[Redundancy Reduction| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Redundancy-Reduction]]
+>- [x] [[Solving Overshooting| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Solving-Overshooting]]
+>- [x] [[Curvature in the Motion Planning| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Motion-Planning]]
+>- [x] [[Brick Grip Detection|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Brick-Grip-Detection]]
 >
 >TROUBLESHOOTING
 
@@ -48,19 +46,17 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >
 >EXPLANATION
 >- [ ] [[Using Multithreading to Control Two Arms| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Using-Multithreading-to-Control-Two-Arms]]
->- [ ] Well Structure for Dual Arms -------- Hugo/Omer
+>- [ ] [[Well Structure for Dual Arms| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Dual-Arm]]
 >
 >TROUBLESHOOTING
 
 **Milestone 04 - Image Perception**
 >[[SUMMARY AND EXECUTION| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-Summary-&-Execution]]
 >
->- [ ] General Overview - Image Perception for the Spawn Location -------- Oli
->
 >EXPLANATION
 >- [ ] Setting Up the Camera -------- Pilar
->- [ ] Taking and Saving a Picture -------- Omer
->- [ ] Image Recognition - Position and Angle of the Spawned Brick -------- Oli
+>- [ ] [[Taking a Photo Using Baxter Cameras| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Taking-a-Picture-Using-Baxter-Cameras]]
+>- [ ] [[Image Analysis| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Image-Analysis]] -------- Oli
 >
 >TROUBLESHOOTING
 >- [ ] Camera Not Working on Physical Robot -------- Pilar
