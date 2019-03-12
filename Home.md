@@ -1,16 +1,19 @@
-# DE3-ROB1 Building a well with DENIRO
+# DE3-ROB1 Building a well with Rethink Robotics Baxter Robot (DE NIRO)
 ## Design Engineering MEng - 2019
 Welcome to our team's wiki!
 
-## About the project
-DENIRO is a Baxter robot which belongs to the Design Engineering department at Imperial College London. This repository contains the code and documentation needed to understand how to build a well out of bricks using image perception with DENIRO.
+## About the Project
+DENIRO is a Baxter robot which belongs to the Design Engineering department at Imperial College London. This repository contains the code and documentation required to understand how to do the following:
+1. Build a well with one arm using DENIRO.
+2. Build a well with two arms using DENIRO.
+3. Build a well with one arm using image perception with DENIRO.
 
 ## The Team
 - Hugo Hasted
 - Jacob Tan
 - Ryan Dai
 - Oliver Thompson
-- Omer Quads
+- Omer Quadri
 - Richard Rui Zhang
 - Pilar Zhang Qiu
 
@@ -21,7 +24,7 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 > - [ ] Setting up and Connecting to Baxter
 
 ### 02 Project Development
-**Milestone 01 - Running Pick and Place in Gazebo**
+**Milestone 01 - Running Pick and Place example in Gazebo**
 >SUMMARY 
 >
 >EXPLANATION 
