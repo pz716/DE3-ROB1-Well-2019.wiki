@@ -7,7 +7,7 @@ Open "take_photo.py"
 
 __Change Image topic:__
 
-To use the cameras on Baxter, you must change the camera topic in line 36. Change the following line 36 to the one shown below. Each camera has it's own topic name, the camera image topic used below is for connecting to the left hand camera. 
+To use the cameras on Baxter, you must change the camera topic in line 36. Change line 36 to the one shown below. Each camera has it's own topic name, the camera image topic used below is for connecting to the left hand camera. 
 
 Line 36:
 `img_topic = "/camera/rgb/image_raw"`
