@@ -1,9 +1,23 @@
-Download "take_photo.py" from the following Github Repository:
+__Download "take_photo.py" from the following Github Repository:__
 https://github.com/markwsilliman/turtlebot/
 
-Place the "take_photo.py" file in your source code folder with your main python file to run all the scripts. 
+Place the "take_photo.py" file in your source code folder with your main python file that runs all the scripts. 
 
-Open "take_photo.py" and edit line 71 to name your image. Change the word 'photo' in 'photo.jpg' to the desired name. If you want to save PNGs, change the file type from '.jpg' too '.png'.
+Open "take_photo.py".
+
+__Change Image topic:__
+
+To use the cameras on Baxter, you must change the camera topic in line 36. Change the following line 31 to the one shown below. Each camera has it's own topic name, the camera image topic used below is for the connecting to the left camera. 
+
+Line 31:
+`img_topic = "/camera/rgb/image_raw"`
+
+Change to following line:
+
+
+__To change name of image saved:__
+
+Edit line 71 to name your image. Change the word 'photo' in 'photo.jpg' to the desired name. If you want to save PNGs, change the file type from '.jpg' too '.png'.
  
 Line 71:
 `img_title = rospy.get_param('~image_title', 'photo.jpg')`
