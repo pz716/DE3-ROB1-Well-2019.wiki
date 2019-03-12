@@ -17,7 +17,10 @@ Change to the following line:
 
 
 To connect to right hand camera, change the camera image topic to the following line:
+
 `img_topic = "/cameras/right_hand_camera/image"`
+
+
 
 __To change name of image saved:__
 
