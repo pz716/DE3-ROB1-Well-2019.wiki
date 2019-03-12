@@ -10,4 +10,4 @@ Placement Order of Bricks:
 
 ![](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/BrickWellLayout.png)
 
-This is a top view showing the order of bricks placed per each layer. 
+This is a top view diagram showing the order of the bricks being placed for each layer. 
