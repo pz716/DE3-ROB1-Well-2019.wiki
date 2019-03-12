@@ -78,6 +78,15 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 **Trial 02 - New IK Python Code** -------- Ryan
 >- [ ] Redundancy Reduction & Pseudoinverse Jacobian
 ---
+## The Team
+- Hugo Hasted
+- Jacob Tan
+- Ryan Dai
+- Oliver Thompson
+- Omer Quads
+- Richard Rui Zhang
+- Pilar Zhang Qiu
+
 ## Useful Resources
 
 ## Bibliography
