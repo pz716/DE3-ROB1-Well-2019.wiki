@@ -70,8 +70,8 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 **Trial 01 - Using MoveIt with the RViz & Gazebo Implementation** -------- Pilar
 >- [ ] Failure when executing the RViz trajectory in Gazebo
 
-**Trial 02 - New IK Python Code** -------- Ryan
->- [ ] Redundancy Reduction & Pseudoinverse Jacobian
+**Trial 02 - New IK Python Code**
+>- [ ] [[Redundancy Reduction & Pseudoinverse Jacobian| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Redundancy-Reduction-&-Pseudoinverse-Jacobian]]
 ---
 ## The Team
 - Hugo Hasted
