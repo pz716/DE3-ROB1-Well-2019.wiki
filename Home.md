@@ -1,5 +1,4 @@
-# DE3-ROB1 Building a well with Rethink Robotics Baxter Robot (DE NIRO)
-## Design Engineering MEng - 2019
+# DE3-ROB1 Building a well with DENIRO Baxter Robot
 Welcome to our team's wiki!
 
 ## About the Project
