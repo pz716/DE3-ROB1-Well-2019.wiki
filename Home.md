@@ -24,7 +24,7 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >TROUBLESHOOTING  
 >- [ ] Adjusting Gripper Width Settings-------- Pilar
 >- [ ] [[Correcting Brick Model Physics| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Correcting-Brick-Model-Physics]] -------- Hugo  
->- [ ] Stopping DENIRO's unwanted movement -------- Jacob   
+>- [ ] Stopping Unwanted Movement of DE NIRO| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Stopping-Unwanted-Movement-of-DE-NIRO]]  
 
 **Milestone 02 - Building a Well using DENIRO (Single Arm)**
 >[[SUMMARY AND EXECUTION| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-02:-Summary-&-Execution]]
