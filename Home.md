@@ -8,71 +8,53 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 2. Build a well with two arms using DENIRO.
 3. Build a well with one arm using image perception with DENIRO.
 
-## The Team
-- Hugo Hasted
-- Jacob Tan
-- Ryan Dai
-- Oliver Thompson
-- Omer Quadri
-- Richard Rui Zhang
-- Pilar Zhang Qiu
-
 ## Contents
 ### 01 Setting Up Workstation
 **Setting up DENIRO & Worsktation** -------- Ric
-> - [ ] Downloading Scripts and Installation of Packages
-> - [ ] Setting up and Connecting to Baxter
+> - [x] Downloading Scripts and Installation of Packages
+> - [x] Setting up and Connecting to Baxter
 
 ### 02 Project Development
-**Milestone 01 - Running Pick and Place example in Gazebo**
->SUMMARY 
+**Milestone 01 - Running Pick and Place in Gazebo**
+>SUMMARY AND EXECUTION -------- Ric
 >
 >EXPLANATION 
->- [x] Pick and Place -------- Jacob  
+>- [ ] Pick and Place Demo scripts -------- Jacob  
 >- [ ] Editing the code to spawn the brick instead of a block -------- Hugo   
 >
->CHALLENGES  
->- [ ] Correcting brick physics (CoM and friction) -------- Hugo  
->- [ ] Gripper width -------- Pilar  
->- [x] Gazebo Simulation Setup -------- Jacob  
->
->EXECUTION  
->- [ ] Running demo in Gazebo -------- Ric  
->
 >TROUBLESHOOTING  
+>- [ ] Adjusting Gripper Width Settings-------- Pilar
+>- [ ] Correcting brick physics (CoM and friction) -------- Hugo  
+>- [ ] Stopping DENIRO's unwanted movement -------- Jacob   
 
 **Milestone 02 - Building a Well using DENIRO (Single Arm)**
->SUMMARY
+>SUMMARY AND EXECUTION
 >
 >EXPLANATION
->- [ ] Well Plan and Brick Positions for Single Arm -------- Hugo/Omer
->- [ ] IK Motion Planning for Single Arm -------- Ryan
->- [x] Quaternion - Mapping the cartesian space to the joint space / Finding the right quaternion -------- Jacob
->- [ ] Redundancy Reduction -------- Ryan
->
->CHALLENGES
->- [ ] Solving Overshooting when Moving to the Spawn Location (Single Arm) -------- Ric
->- [ ] Enhancing Motion Planning: Curvature in the Motion Planning -------- Ric
->
->EXECUTION
+>- [ ] Motion Basics
+>   - [ ] Well Structure for Single Arm -------- Hugo/Omer
+>   - [ ] IK Motion Planning for Single Arm -------- Ryan
+>   - [ ] Quaternion - Mapping the cartesian space to the joint space / Finding the right quaternion -------- Jacob
+>   - [ ] Redundancy Reduction -------- Ryan
+>- [x] Solving Overshooting when Moving to the Spawn Location -------- Ric
+>- [x] Curvature in the Motion Planning -------- Ric
+>- [x] Failure to Pick up a Brick and Recovery (Will just merge them both in one)
+>   - [ ] Approach 1: Force Sensing -------- Ryan
+>   - [ ] Approach 2: Gripper Distance -------- Ric
 >
 >TROUBLESHOOTING
 
 **Milestone 03 - Building a Well using DENIRO (Dual Arm)**
->SUMMARY
+>SUMMARY AND EXECUTION
 >
 >EXPLANATION
->- [x] Dual arm -------- Jacob
->
->CHALLENGES
->- [ ] Well Plan and Brick Positions for Dual Arm -------- Hugo/Omer
->
->EXECUTION
+>- [ ] Using Multithreading to Use Two Arms -------- Jacob
+>- [ ] Well Structure for Dual Arms -------- Hugo/Omer
 >
 >TROUBLESHOOTING
 
 **Milestone 04 - Image Perception**
->SUMMARY
+>SUMMARY AND EXECUTION
 >
 >- [ ] General Overview - Image Perception for the Spawn Location -------- Oli
 >
@@ -81,39 +63,17 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >- [ ] Taking and Saving a Picture -------- Omer
 >- [ ] Image Recognition - Position and Angle of the Spawned Brick -------- Oli
 >
->CHALLENGES
->
->EXECUTION
->
 >TROUBLESHOOTING
->- [ ] Troubleshooting: Camera Not Working on Physical Robot -------- Pilar
->- [ ] Troubleshooting: Camera Not Working on Simulator -------- Pilar
->- [ ] Troubleshooting: Removing the Gripper -------- Oli
->- [ ] Troubleshooting: Image Not Processed -------- Oli
-
-**Milestone 05 - Error Detection and Failure Recovery when Picking a Brick**
->SUMMARY
->
->EXPLANATION
->- [ ] Solution 1: Force Sensing -------- Ryan
->- [ ] Solution 2: Distance Gripped -------- Ric
->- [ ] Solution Implementation -------- Ric
->
->CHALLENGES
->
->EXECUTION
->
->TROUBLESHOOTING
+>- [ ] Camera Not Working on Physical Robot -------- Pilar
+>- [ ] Camera Not Working on Simulator -------- Pilar
+>- [ ] Removing the Gripper from the Camera Image -------- Oli
+>- [ ] Failure to Run Image Recognition on Camera Image-------- Oli
 
 ### 02 Project Specifications and Requirements
 
 ### 03 Trials and Errors - Working with Franka Emika Panda
 **Trial 01 - Using MoveIt with the RViz & Gazebo Implementation** -------- Pilar
->- [ ] Introduction to MoveIt
->- [ ] Running the Pick and Place demo in RViz
->- [ ] Error when executing the RViz trajectory in Gazebo
->- [ ] Debugging
->- [ ] Exploring possible solutions / Giving up on MoveIt
+>- [ ] Failure when executing the RViz trajectory in Gazebo
 
 **Trial 02 - New IK Python Code** -------- Ryan
 >- [ ] Redundancy Reduction & Pseudoinverse Jacobian
