@@ -1,4 +1,3 @@
-# Understanding the Camera Settings in Baxter
 ## DENIRO Visual Sensors
 The DENIRO robot counts with a total of 3 in-built Baxter cameras (head, right-hand and left-hand cameras) and 3 additional sensors (2D LIDAR, Kinect and 360º camera).
 
