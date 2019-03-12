@@ -3,7 +3,7 @@ First of all, we need to find that the camera topic for the left-hand camera tha
 
 As mentioned earlier, it is essential to know the camera and the image topic names in order to find the topic containing the 'photo'.
 
-From the [previous step](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-Up-the-Camera) we know that:
+From the [previous step](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Understanding-the-Camera-Settings-in-Baxter) we know that:
 
 ```python
 cameraName = left_hand_camera
