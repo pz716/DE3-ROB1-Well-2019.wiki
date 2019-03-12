@@ -1,4 +1,5 @@
 __Download "take_photo.py" from the following Github Repository:__
+
 https://github.com/markwsilliman/turtlebot/
 
 Place the "take_photo.py" file in your source code folder with your main python file that runs all the scripts. 
