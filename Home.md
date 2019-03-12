@@ -1,11 +1,12 @@
-# DE3-ROB1 Building a well with DENIRO Baxter Robot
+# DE3-ROB1 Building a well with Baxter Robot, DE NIRO
 Welcome to our team's wiki!
 
 ## About the Project
-DENIRO is a Baxter robot which belongs to the Design Engineering department at Imperial College London. This repository contains the code and documentation required to understand how to do the following:
-1. Build a well with one arm using DENIRO.
-2. Build a well with two arms using DENIRO.
-3. Build a well with one arm using image perception with DENIRO.
+DE NIRO is a Baxter robot which belongs to the Design Engineering department at Imperial College London. This repository contains the code and documentation required to understand how to do the following:
+1. Build a well with DE NIRO using a single arm in Gazebo.
+2. Build a well with DE NIRO using a single arm.
+3. Build a well with DE NIRO using two arms.
+4. Build a well with DE NIRO using image perception.
 
 ## Contents
 ### 01 Setting Up Workstation
