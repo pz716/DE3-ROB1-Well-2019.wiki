@@ -32,6 +32,7 @@ Line 71:
 __Run the File:__
 
 In your main python file, add the following code:
+
 `os.system('python take_photo.py')`
 
 ***Please note that if you rename the "take_photo.py" file, you must update this line in your main python file.
@@ -40,6 +41,6 @@ The image will be saved on the computer, you must find the directory where it is
 `/home/petar/catkin_ws/src/WELL/scripts/final/perception_test/photo.jpg`
 
 To read and process that saved image, use the following code:
-`image=cv2.imread('/home/petar/catkin_ws/src/WELL/scripts/final/perception_test/l1.jpg')`
+`image=cv2.imread('/home/petar/catkin_ws/src/WELL/scripts/final/perception_test/photo.jpg')`
 
-***Please note that the directory specified in the code will be different for each computer. Once you have found where the image is being saved, replace `'/home/petar/catkin_ws/src/WELL/scripts/final/perception_test/l1.jpg'` with your directory. 
+***Please note that the directory specified in the code will be different for each computer. Once you have found where the image is being saved, replace `'/home/petar/catkin_ws/src/WELL/scripts/final/perception_test/photo.jpg'` with your directory. 
