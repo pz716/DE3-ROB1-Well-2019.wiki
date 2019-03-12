@@ -15,19 +15,19 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 
 ### 02 Project Development
 **Milestone 01 - Running Pick and Place in Gazebo**
->SUMMARY AND EXECUTION -------- Ric
+>[[SUMMARY AND EXECUTION| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Summary-&-Execution]]
 >
 >EXPLANATION 
 >- [ ] Pick and Place Demo scripts -------- Jacob  
->- [ ] Editing the code to spawn the brick instead of a block -------- Hugo   
+>- [ ] [[Spawning Bricks| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Bricks]]
 >
 >TROUBLESHOOTING  
 >- [ ] Adjusting Gripper Width Settings-------- Pilar
->- [ ] Correcting brick physics (CoM and friction) -------- Hugo  
+>- [ ] [[Correcting Brick Model Physics| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Correcting-Brick-Model-Physics]] -------- Hugo  
 >- [ ] Stopping DENIRO's unwanted movement -------- Jacob   
 
 **Milestone 02 - Building a Well using DENIRO (Single Arm)**
->SUMMARY AND EXECUTION
+>[[SUMMARY AND EXECUTION| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-02:-Summary-&-Execution]]
 >
 >EXPLANATION
 >- [ ] Motion Basics
@@ -44,16 +44,16 @@ DENIRO is a Baxter robot which belongs to the Design Engineering department at I
 >TROUBLESHOOTING
 
 **Milestone 03 - Building a Well using DENIRO (Dual Arm)**
->SUMMARY AND EXECUTION
+>[[SUMMARY AND EXECUTION| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-03:-Summary-&-Execution]]
 >
 >EXPLANATION
->- [ ] Using Multithreading to Use Two Arms -------- Jacob
+>- [ ] [[Using Multithreading to Control Two Arms| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Using-Multithreading-to-Control-Two-Arms]]
 >- [ ] Well Structure for Dual Arms -------- Hugo/Omer
 >
 >TROUBLESHOOTING
 
 **Milestone 04 - Image Perception**
->SUMMARY AND EXECUTION
+>[[SUMMARY AND EXECUTION| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-Summary-&-Execution]]
 >
 >- [ ] General Overview - Image Perception for the Spawn Location -------- Oli
 >
