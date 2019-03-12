@@ -4,6 +4,9 @@ The DENIRO robot counts with a total of 3 in-built Baxter cameras (head, right-h
 
 For the image recognition algorithm, either the left or right-hand cameras can be used. In this project, we will use the **left-hand camera**.
 
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/deniro_arrow_cropped.jpg)
+Figure 1. Location of right-hand camera in robot DENIRO
+
 ## Camera Body Definition (URDF files)
 The camera body definitions can be found in the robot's URDF (Universal Robot Description Format) files, where all the elements of the robot are defined. 
 
