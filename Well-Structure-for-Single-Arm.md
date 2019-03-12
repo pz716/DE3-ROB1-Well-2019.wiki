@@ -4,6 +4,6 @@ Within the matrix, each row represents one brick. There are seven columns, the f
 
 Well Structure Variable Names:
 
+![](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/SingleArmWellCool.png)
 
-
-Placement Order:
+Placement Order
