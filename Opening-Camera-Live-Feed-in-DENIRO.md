@@ -1,4 +1,3 @@
-# Opening Camera Live Feed in DENIRO
 ## Camera Topic
 First of all, we need to find that the camera topic for the left-hand camera that contains the image info or 'photo'.
 
@@ -23,3 +22,5 @@ A list of all addressable topics will be printed and you will be able to find th
 
 ![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/cameratopic_highlighted.jpg)
 Figure 1. Image topic for the left-hand camera highlighted
+
+## Viewing the Live Feed of an Image Topic
