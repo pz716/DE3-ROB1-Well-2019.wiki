@@ -6,6 +6,8 @@ Well Structure Variable Names:
 
 ![](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/SingleArmWellCool.png)
 
-Placement Order
+Placement Order of Bricks:
 
-![](https://github.com/pz716/DE3-ROB1-Well-2019)
+![](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/BrickWellLayout.png)
+
+This is a top view showing the order of bricks being placed for each layer. 
