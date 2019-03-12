@@ -102,6 +102,10 @@ In this script, the <gazebo> extension specifies an additional URDF property nee
 ```
 It is important to emphasize the lines containing the camera and image topic names, as these will be required in the next steps.
 
-`<cameraName>left_hand_camera</cameraName>`
+```xacro
+<cameraName>left_hand_camera</cameraName>
+```
 
-`<imageTopicName>image</imageTopicName>`
+```xacro
+<imageTopicName>image</imageTopicName>
+```
