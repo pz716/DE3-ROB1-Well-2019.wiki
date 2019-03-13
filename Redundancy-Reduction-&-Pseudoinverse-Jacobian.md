@@ -7,12 +7,12 @@ This was performed by first calculating the Jacobian in Matlab. We used the DH p
 The rest was done in python, using the iterative pseudo-inverse Jacobian method.
 ```
 for i in range (count):    
-  vel = ref_vel[i]   
-  pinvJ = np.linalg.pinv(J(qs[i]))  
-  qVSol = np.matmul(pinvJ, vel)*dt  
-  qSol = np.add(qVSol, qs[i])  
-  qs[i+1] = qSol  
-  print(i)  
+#Solve for the configuration satisfying the desired end effector positions
+  vel = ref_vel[i] #take the first reference velocity  
+  pinvJ = np.linalg.pinv(J(qs[i])) #calculate the pseudo-inverse and sub-in values for J  
+  qVSol = np.matmul(pinvJ, vel)*dt #inverse kinematics; multiply pseudo-inverse J by the velocity to give qVelocity  
+  qSol = np.add(qVSol, qs[i]) #integrate the qVelocity to give the next q  
+  qs[i+1] = qSol #store the value of q  
 ```
 # Limitations
 The method had severe limitations. It was impossible to control the orientation of the end effector using analytical methods as the Franka Panda robot has a non-spherical wrist. This means that the orientation and pose of the end effector cannot be decoupled, or in other words, independently controlled. This is suggested by Pieper's principle which states that if a 6 dof robot has 3 consecutive coordinate frames meeting at the same origin, then an analytical solution is guaranteed to exist for the coupled nonlinear inverse pose kinematics problem.
