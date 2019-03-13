@@ -4,3 +4,4 @@ It is clear that the robot IK solver has built in redundancy reduction from obse
 
 # Bibliography
 https://www.youtube.com/watch?v=VhUA0jf7tI8&t=7s
+https://www.ohio.edu/mechanical-faculty/williams/html/pdf/BaxterKinematics.pdf
