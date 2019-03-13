@@ -5,8 +5,6 @@ Uses DE NIRO robot to build a well structure with a single arm.
 
 Green steps of the process are additions from the previous milestone.
 
-(Video of Milestone 02)
-
 # Execution
 Set up Baxter (use guide from section 1): 
 (Hyperlink to setting up Baxter)
