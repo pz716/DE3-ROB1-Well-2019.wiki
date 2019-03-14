@@ -6,7 +6,7 @@
 
 # Summary
 Uses DE NIRO robot to build a well structure with a single arm using image recognition.
-**NOTE: This code only works on the real robot**
+**NOTE: This code only works on the real robot due to the camera topic nature**
 
 ![](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Milestone_04_diagram.png)
 
@@ -72,6 +72,8 @@ If you try to open the camera feed without the physical robot, you might experie
 
 Conclusion: Connect robot DENIRO to the laptop and [run the cameras](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Opening-the-Camera-Feed-in-DENIRO) as usual.
 
-
+***
 ## Removing the Gripper from the Camera Image -------- Oli
+
+***
 ## Failure to Run Image Recognition on Camera Image-------- Oli
