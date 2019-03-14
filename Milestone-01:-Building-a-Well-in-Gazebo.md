@@ -5,7 +5,7 @@
 # Summary
 Uses DE NIRO in Gazebo Simulator to build a well structure with a single arm.
 
-![](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Milestone_01_diagram.png)
+![](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/Milestone_01_diagram.jpg)
 
 # Execution
 Launch DE NIRO robot model in Gazebo in ROS:  
