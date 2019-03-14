@@ -1,5 +1,3 @@
-## Motion Planning
-
 The path that Baxter's gripper takes after picking a brick has been designed to minimize two different errors. Firstly, we wanted to remove the possibility of the brick changing its position in the gripper as it was being dragged along the surface of the table, initially we achieved this by simply lifting the brick directly up but later we experimented with different curves that have a steep initial gradient. 
 Secondly, we wanted to avoid collisions between the brick currently being placed and bricks that have already been placed in the well. To do this we made took a path that lifted the brick high above the current layer of the well that was being built before safely dropping directly down and releasing the brick at a safe height. We went through several iterations of different paths to find one that had the least errors. 
 
