@@ -4,7 +4,7 @@
 ### Milestones  
 **[[Milestone 01|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Building-a-Well-in-Gazebo]]**
 >[[Pick and Place|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Pick-and-Place]]  
->[[Spawning Bricks|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Models]]  
+>[[Spawning Models|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Models]]  
 >Gripper Settings  
 >[[Brick Physics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Correcting-Brick-Model-Physics]]  
 >[[DE NIRO Physics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Stopping-Unwanted-Movement-of-DE-NIRO]]  
@@ -19,7 +19,7 @@
 >[[Grip Detection|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Brick-Grip-Detection]]  
 
 **[[Milestone 03|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-03:-Building-a-Well-with-Baxter-Using-Dual-Arms]]**  
->[[Dual Arm|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Dual-arm-control]]  
+>[[Dual Arm Control|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Dual-arm-control]]  
 >[[Dual Arm Well Structure|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Dual-Arm]]  
 
 **[[Milestone 04|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-https:-Building-a-Well-with-Baxter-Using-Image-Perception]]**  
