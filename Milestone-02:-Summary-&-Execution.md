@@ -10,4 +10,6 @@ Set up Baxter (use guide from section 1):
 (Hyperlink to setting up Baxter)
 
 Run the milestone_02 script:  
+`cd ~/*milestone_1 code directory*`
+
 `python milestone_2.py`
