@@ -9,14 +9,5 @@ Green steps of the process are additions from the previous milestone.
 Set up Baxter (use guide from section 1): 
 (Hyperlink to setting up Baxter)
 
-Copy files into required location.
-(?)
-
-Initialise Baxter
-(?)
-
-Calibrate left arm
-(?)
-
 Run the milestone_02 script:  
-'?'
+`python milestone_2.py`
