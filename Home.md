@@ -55,7 +55,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 - Richard Rui Zhang
 - Pilar Zhang Qiu
 
-## Useful Resources
+## Useful Resources and Bibliography
 ### GitHub and Git
 * https://guides.github.com
 * Git basics: https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
@@ -87,5 +87,3 @@ To 'get started' with learning ros, you may find doing the following helps you t
 #. Within that workspace, `create a catkin package`_.
 .. _`complete catkin workspace`: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 .. _`create a catkin package`: http://wiki.ros.org/ROS/Tutorials/CreatingPackage
-
-## Bibliography
