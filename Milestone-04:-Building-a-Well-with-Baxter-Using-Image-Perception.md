@@ -76,9 +76,11 @@ Conclusion: Connect robot DENIRO to the laptop and [run the cameras](https://git
 
 ***
 ## Removing the Gripper from the Camera Image
-When taking an image with Baxter's arm cameras, the grippers area within the photo. These had to be removed from the photo so that the image recognition could work successfully. A simple solution was implemented by taking the photos with the grippers open as much as possible and then cropping the photo. Cropping on pngs file formats can be done with Python by treating the photo as a matrix and selecting the pixels in the new image that are desired. 
+When taking an image with Baxter's arm cameras, the grippers area within the photo. These had to be removed from the photo so that the image recognition could work successfully. A simple solution was implemented by taking the photos with the grippers open as much as possible and then cropping the photo. Cropping on png file formats can be done with Python by treating the photo as a matrix and selecting the pixels in the new image that are desired. 
 
 Our code crops the image with the default camera resolution and with the grippers on width setting '4' and whilst being fully open. If any of these conditions change, the cropping will need adjusting. 
+
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%recognitionpper%20out.PNG)
 
 ***
 ## Failure to Run Image Recognition on Camera Image
