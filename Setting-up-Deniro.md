@@ -18,6 +18,10 @@ to install them into ubuntu you will need type the following into the terminal
 
 If you encounter any errors due to using newer versions of Ubuntu please refer to the package websites for assistance. 
 
+## Initialising all python files
+Once all the code are copied into the directory, run `chmod +x *name_of_the_python_code.py*` to make all the python code executable. 
+
+
 ## Setting up and Connecting to Baxter
 To connect your laptop to Baxter you will need an ethernet port on your laptop. Baxter will have an ethernet cable on his right hand side.  
 
