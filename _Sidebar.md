@@ -23,3 +23,6 @@
 >[[Dual Arm Well Structure|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Dual-Arm]]  
 
 **[[Milestone 04|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-Summary-&-Execution]]**  
+>Setting Up the Camera  
+>[[Picture Taking|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Taking-a-Picture-Using-Baxter-Cameras]]  
+>[[Image Analysis|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Image-Analysis]]  
