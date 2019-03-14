@@ -1,5 +1,3 @@
-It is clear that the robot IK solver has built in redundancy reduction from observation - it moves between poses smoothly and predictably. This is because the Newton Raphson method, which we believe the robot actually uses for IK solving, employs the pseudo-inverse Jacobian in its calculation, which has the property that it minimises the joint angle changes if there are multiple solutions to get to a desired end effector pose.
-
 ## Pseudoinverse Jacobian
 
 In one trial to get the Franka Panda working, the pseudo-inverse inverse kinematics was used to calculate joint angles, which in itself is a method of redundancy reduction. It enabled the robot to move from one position to another in a 'reasonable' way, that is, it did not rotate extraneously to reach even a nearby position, but reached the position with minimal changes in joint angles.
