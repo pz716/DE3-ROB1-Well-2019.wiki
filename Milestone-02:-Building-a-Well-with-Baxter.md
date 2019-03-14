@@ -14,6 +14,7 @@ Set up Baxter (use guide from section 1):
 [[Setting up Deniro| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-up-Deniro]]
 
 Run the milestone_02 script:  
-`cd ~/*milestone_2 code directory*`
-
-`python milestone_2.py`
+```
+cd ~/milestone_2 code directory
+python milestone_2.py
+```
