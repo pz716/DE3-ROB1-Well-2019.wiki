@@ -39,9 +39,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 >[[Taking a Photo Using Baxter Cameras| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Taking-a-Picture-Using-Baxter-Cameras]]  
 >[[Image Analysis| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Image-Analysis]]  
 
-### 04 Project Specifications and Requirements
-
-### 05 Additional Research - Franka Emika Panda Robot
+### 04 Additional Research - Franka Emika Panda Robot
 >Failure when executing the RViz trajectory in Gazebo ----- Pilar  
 >[[Redundancy Reduction| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Redundancy-Reduction]]
 
