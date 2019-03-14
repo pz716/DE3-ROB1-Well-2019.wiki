@@ -1,5 +1,5 @@
 ## Directory
-### [[Home|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/DE3-ROB1-Building-a-well-with-Baxter-Robot,-DE-NIRO]]  
+### [[Home|https://github.com/pz716/DE3-ROB1-Well-2019/wiki]]  
 ### Setting Up Workstation  
 [[Setting Up Gazebo|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-Up-Gazebo]]  
 [[Setting Up DE NIRO|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-up-Deniro]]  
