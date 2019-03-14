@@ -1,4 +1,4 @@
-# Image Recognition - Position and Angle of the Spawned Brick
+## Image Recognition - Position and Angle of the Spawned Brick
 After the image has been saved, it is read by the OpenCV using the 'imread' function before the object is passed to the 'brick_boi' (building orientation index) function. From here the image is cropped to remove the grippers from view, before being processed into BGR colour-space, then desaturated and blurred.   
 `img = image[:, 216:481] #crop image to remove grippers from view`  
 ![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/colour%20brick.png)  
