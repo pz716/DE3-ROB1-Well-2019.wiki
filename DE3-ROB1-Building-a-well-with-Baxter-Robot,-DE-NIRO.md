@@ -1,4 +1,3 @@
-# DE3-ROB1 Building a well with Baxter Robot, DE NIRO
 Welcome to our team's Wiki!
 
 ## About the Project
