@@ -21,7 +21,14 @@ If you encounter any errors due to using newer versions of Ubuntu please refer t
 ## Setting up and Connecting to Baxter
 To connect your laptop to Baxter you will need an ethernet port on your laptop. Baxter will have an ethernet cable on his right hand side.  
 
-In a terminal, change your directory to where the file you want to run on Baxter is and type  `$ ./baxter.sh` which will specify that you are now running your code on Baxter in real life. 
+**NOTE: Wait for the green light on DE NIRO's head to be permanently on before executing more commands**
 
+To establish the connection netween the laptop and DE NIRO, run `cd ~/catkin_ws` and `./baxter.sh`
 
+To enable the motors (enable DE NIRO):`rosrun baxter_tools enable_robot.py -e`
 
+To untuck the arms: `rosrun baxter_tools tuck_arms.py -u`
+
+To change DE NIRO's face (**SUPER IMPORTANT!**): `rosrun baxter_examples xdisplay_image.py -f /home/petar/*image directory*/*image name.png(jpeg)*`
+
+To calibrate the grippers: `rosrun baxter_examples gripper_keyboard.py` and type c and C to calibrate the left gripper and right gripper. Once done, do ctrl-c to exit the calibration code.
