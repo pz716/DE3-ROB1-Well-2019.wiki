@@ -7,7 +7,7 @@
 **[[Milestone 01|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Building-a-Well-in-Gazebo]]**
 >[[Pick and Place|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Pick-and-Place]]  
 >[[Spawning Models|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Models]]  
->Gripper Settings  
+>[[Gripper Settings|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Adjusting-the-Gripper's-Width]]  
 >[[Brick Physics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Correcting-Brick-Model-Physics]]  
 >[[DE NIRO Physics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Stopping-Unwanted-Movement-of-DE-NIRO]]  
 
