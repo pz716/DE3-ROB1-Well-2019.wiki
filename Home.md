@@ -1,5 +1,5 @@
 # DE3-ROB1 Building a well with Baxter Robot, DE NIRO
-Welcome to our team's wiki!
+Welcome to our team's Wiki!
 
 ## About the Project
 DE NIRO is a Baxter robot which belongs to the Design Engineering department at Imperial College London. This repository contains the code and documentation required to understand how to do the following:
