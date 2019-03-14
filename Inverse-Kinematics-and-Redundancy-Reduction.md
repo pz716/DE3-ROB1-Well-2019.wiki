@@ -1,3 +1,4 @@
+# Inverse Kinematics
 Inverse kinematics is the problem of converting a desired pose into joint angles for all joints. We used the built in service:  
 `from baxter_core_msgs.srv import (`  
     `SolvePositionIK,`  
