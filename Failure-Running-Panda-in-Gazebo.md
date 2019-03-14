@@ -33,7 +33,12 @@ roslaunch franka_gazebo panda_arm_hand.launch
 Then, go back to RViz and click on 'Plan and Execute'. Gazebo should receive and execute the motion planning commands. However, this is not happening. 
 
 ### 3. Troubleshooting
-After browsing the scripts and looking at the available topics, it became clear that RViz was publishing the robot trajectory path or poses to a topic called  `/move_group/fake_controller_joint_states` (Node A). Then, the Python script `panda_publisher.py` would listen to this and publish to a set of topics called `/franka/joint{}_position_controller/command` (Node B) in such a way that the data could be read by Gazebo. Finally Gazebo would listen to the commands in node B and execute them.
+After browsing the scripts and looking at the available topics, it became clear that RViz was publishing the robot trajectory path or poses to a topic called:
+`/move_group/fake_controller_joint_states` (Node A). 
+
+Then, the Python script `panda_publisher.py` would listen to this and publish to a set of topics called `/franka/joint{}_position_controller/command` (Node B) in such a way that the data could be read by Gazebo. 
+
+Finally Gazebo would listen to the commands in node B and execute them.
 
 **Python script:** panda_publisher.py
 ```python
