@@ -11,5 +11,8 @@ The Baxter arm has a non-spherical wrist and shoulder and 3 kinematic offsets. P
 
 Therefore, we take an educated guess that numerical solutions must be used, with the most likely one used in the Baxter robot being the Newton Raphson numerical inverse kinematics. Evidence for this includes the inaccuracy of about 1%, and the fact that sometimes the IK solver converges to an alternative solution (arm twisting more than 360 degrees to reach a desired end effector position, and moves in unexpected ways).
 
+# Redundancy Reduction 
+It is clear that the robot IK solver has built in redundancy reduction from observation - it moves between poses smoothly and predictably. This is because the Newton Raphson method, which we believe the robot actually uses for IK solving, employs the pseudo-inverse Jacobian in its calculation, which has the property that it minimises the joint angle changes if there are multiple solutions to get to a desired end effector pose.
+
 # Bibliography
 https://www.ohio.edu/mechanical-faculty/williams/html/pdf/BaxterKinematics.pdf
