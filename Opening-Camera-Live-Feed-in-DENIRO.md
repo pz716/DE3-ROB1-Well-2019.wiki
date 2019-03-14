@@ -10,13 +10,7 @@ cameraName = left_hand_camera
 imageTopicName = image
 robotNamespace = cameras
 ```
-Therefore the topic that will enable us to open the live feed of the left-hand camera is:
-
-/robotNamespace/cameraName/imageTopicName
-
-which in our case is
-
-`cameras/left_hand_Camera/image`
+Therefore the camera feed topic that we want to access is: `/robotNamespace/cameraName/imageTopicName` which in our case is `cameras/left_hand_Camera/image`.
 
 A more intuitive way of finding the right topic -or in case the prior did not work- is to open the terminal and print the list of topics with the command:
 
@@ -48,5 +42,6 @@ Due to the bandwidth limits of the physical robot, only a maximum of 2 cameras c
 ```
 $ rosrun image_view image_view image:=/cameras/left_hand_camera/image
 ```
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/livefeed2.png)
 
-Note: If you want to open the live feed of another camera, just replace the path `cameras/left_hand_camera/image` with the path to another camera (e.g. cameras/head_camera/image) and make sure that the new [camera is open](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Understanding-the-Camera-Settings-in-Baxter).
+Note: If you want to open the live feed of another camera, just replace the topic `cameras/left_hand_camera/image` with the topic name of another camera (e.g. cameras/head_camera/image) and make sure that the new [camera is open](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Understanding-the-Camera-Settings-in-Baxter).
