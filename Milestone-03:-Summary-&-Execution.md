@@ -10,7 +10,7 @@ Set up Baxter (use guide from section 1):
 
 (Hyperlink to setting up Baxter)
 
-Run the milestone_02 script:
+Run the milestone_03 script:
 
 `cd ~/*milestone_3 code directory*`
 
