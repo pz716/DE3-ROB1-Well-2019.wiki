@@ -44,4 +44,4 @@ $ rosrun image_view image_view image:=/cameras/left_hand_camera/image
 ```
 ![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/livefeed2.png)
 
-Note: If you want to open the live feed of another camera, just replace the topic `cameras/left_hand_camera/image` with the topic name of another camera (e.g. cameras/head_camera/image) and make sure that the new [camera is open](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Understanding-the-Camera-Settings-in-Baxter).
+Note: If you want to open the live feed of another camera, just replace the topic `cameras/left_hand_camera/image` with the topic name of another camera (e.g. `cameras/head_camera/image`) and make sure that the new [camera is open](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Understanding-the-Camera-Settings-in-Baxter).
