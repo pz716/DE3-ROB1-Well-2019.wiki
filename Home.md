@@ -32,7 +32,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 >[[Dual Arm Control| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Dual-Arm-Control]]  
 >[[Well Structure for Dual Arms| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Dual-Arm]]  
 
-**[[Milestone 04 - Building a Well Using Image Perception| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-https:-Building-a-Well-with-Baxter-Using-Image-Perception]]**
+**[[Milestone 04|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-Building-a-Well-with-Baxter-Using-Image-Perception]]**
 >[[Camera Settings in Baxter|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Understanding-the-Camera-Settings-in-Baxter]]  
 >[[Opening the Camera Feed|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Opening-the-Camera-Feed-in-DENIRO]]  
 >[[Taking a Photo Using Baxter Cameras| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Taking-a-Picture-Using-Baxter-Cameras]]  
