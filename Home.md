@@ -15,7 +15,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 
 ### 02 Milestones
 **[[Milestone 01 - Running Pick and Place in Gazebo| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Summary-&-Execution]]**
->[[Pick and Place Demo scripts| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Pick-and-Place]]  
+>[[Pick and Place| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Pick-and-Place]]  
 >[[Spawning Bricks| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Bricks]]  
 >Adjusting Gripper Width Settings-------- Pilar  
 >[[Correcting Brick Model Physics| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Correcting-Brick-Model-Physics]]  
