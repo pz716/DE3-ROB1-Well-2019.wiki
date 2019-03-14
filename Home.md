@@ -27,7 +27,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 >[[Quaternion| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Quaternion]]  
 >[[Redundancy Reduction| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Redundancy-Reduction]]  
 >[[Solving Overshooting| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Solving-Overshooting]]  
->[[Curvature in the Motion Planning| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Motion-Planning]]  
+>[[Motion Planning| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Motion-Planning]]  
 >[[Brick Grip Detection|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Brick-Grip-Detection]]  
 
 **[[Milestone 03 - Building a Well using DENIRO (Dual Arm)| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-03:-Summary-&-Execution]]**
