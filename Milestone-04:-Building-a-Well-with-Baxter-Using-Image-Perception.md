@@ -68,7 +68,9 @@ $ rosrun baxter_tools camera_control.py -o left_hand_camera
 
 ***
 ## Camera Not Working on Simulator
-If you try to open the camera feed without the physical robot, you might experience a **time-out error**. The topic exists and the cameras are defined in the URDF files, but what does it not work? That is because the cameras are not connected (robot DENIRO is not connected to the laptop) and the terminal shows a time-out error after trying several times to connect to the physical cameras. 
+If you try to open the camera feed without the physical robot, you might experience a **time-out error**. 
+
+The camera image topic exists and the cameras are defined in the URDF files, but what does it not work? That is because the cameras are not connected (robot DENIRO is not connected to the laptop) and the terminal shows a time-out error after trying several times to connect to the physical cameras. 
 
 Conclusion: Connect robot DENIRO to the laptop and [run the cameras](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Opening-the-Camera-Feed-in-DENIRO) as usual.
 
