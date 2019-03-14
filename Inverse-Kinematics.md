@@ -12,11 +12,5 @@ The Baxter arm has a non-spherical wrist and shoulder and 3 kinematic offsets. P
 
 Therefore, we take an educated guess that numerical solutions must be used, with the most likely one used in the Baxter robot being the Newton Raphson numerical inverse kinematics. Evidence for this includes the inaccuracy of about 1%, and the fact that sometimes the IK solver converges to an alternative solution (arm twisting more than 360 degrees to reach a desired end effector position, and moves in unexpected ways).
 
-
-# Motion Planning
-Initially motion planning was done by first retracting from the current position (only z-movement), approaching the desired pose in a straight line, then servo-ing down (again, only z-movement) to the final position, as illustrated here:
-
-![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/a2ee64885fd94b183f1dce2af67a27a2.png) 
-
 # Bibliography
 https://www.ohio.edu/mechanical-faculty/williams/html/pdf/BaxterKinematics.pdf
