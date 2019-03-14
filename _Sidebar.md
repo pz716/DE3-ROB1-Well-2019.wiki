@@ -2,14 +2,14 @@
 ### [[Home|https://github.com/pz716/DE3-ROB1-Well-2019/wiki]]  
 ### [[Setting Up Workstation|https://github.com/pz716/DE3-ROB1-Well-2019/wiki]]  
 ### Milestones  
-**[[Milestone 01|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Summary-&-Execution]]**
+**[[Milestone 01|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Building-a-Well-in-Gazebo]]**
 >[[Pick and Place|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Pick-and-Place]]  
->[[Spawning Bricks|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Bricks]]  
+>[[Spawning Bricks|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Models]]  
 >Gripper Settings  
 >[[Brick Physics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Correcting-Brick-Model-Physics]]  
 >[[DE NIRO Physics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Stopping-Unwanted-Movement-of-DE-NIRO]]  
 
-**[[Milestone 02|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-02:-Summary-&-Execution]]**  
+**[[Milestone 02|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-02:-Building-a-Well-with-Baxter]]**  
 >[[Single Arm Well Structure|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Single-Arm]]  
 >[[Inverse Kinematics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Inverse-Kinematics]]  
 >[[Quaternion|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Quaternion]]  
@@ -18,11 +18,11 @@
 >[[Motion Planning|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Motion-Planning]]  
 >[[Grip Detection|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Brick-Grip-Detection]]  
 
-**[[Milestone 03|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-03:-Summary-&-Execution]]**  
+**[[Milestone 03|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-03:-Building-a-Well-with-Baxter-Using-Dual-Arms]]**  
 >[[Dual Arm|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Dual-arm-control]]  
 >[[Dual Arm Well Structure|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Dual-Arm]]  
 
-**[[Milestone 04|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-Summary-&-Execution]]**  
+**[[Milestone 04|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-https:-Building-a-Well-with-Baxter-Using-Image-Perception]]**  
 >Setting Up the Camera  
 >[[Picture Taking|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Taking-a-Picture-Using-Baxter-Cameras]]  
 >[[Image Analysis|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Image-Analysis]]  
