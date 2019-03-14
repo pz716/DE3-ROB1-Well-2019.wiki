@@ -1,3 +1,7 @@
+# Index
+* Summary
+* Execution
+
 # Summary
 Uses DE NIRO in Gazebo Simulator to build a well structure with a single arm.
 
