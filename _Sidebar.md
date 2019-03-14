@@ -1,6 +1,8 @@
 ## Directory
 ### [[Home|https://github.com/pz716/DE3-ROB1-Well-2019/wiki]]  
-### [[Setting Up Workstation|https://github.com/pz716/DE3-ROB1-Well-2019/wiki]]  
+### Setting Up Workstation  
+[[Setting Up Gazebo|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-Up-Gazebo]]  
+[[Setting Up DE NIRO|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-up-Deniro]]  
 ### Milestones  
 **[[Milestone 01|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Building-a-Well-in-Gazebo]]**
 >[[Pick and Place|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Pick-and-Place]]  
