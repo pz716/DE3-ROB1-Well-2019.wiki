@@ -31,7 +31,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 >[[Brick Grip Detection|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Brick-Grip-Detection]]  
 
 **[[Milestone 03 - Building a Well using DENIRO (Dual Arm)| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-03:-Summary-&-Execution]]**
->[[Using Multithreading to Control Two Arms| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Using-Multithreading-to-Control-Dual-Arms]]  
+>[[Dual Arm Control| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Dual-Arm-Control]]  
 >[[Well Structure for Dual Arms| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Dual-Arm]]  
 
 **[[Milestone 04 - Image Perception| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-Summary-&-Execution]]**
