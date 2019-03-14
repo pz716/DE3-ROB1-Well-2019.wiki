@@ -8,6 +8,6 @@ Launch DE NIRO robot model in Gazebo in ROS:
 `roslaunch baxter_gazebo baxter_world.launch`
 
 Run the milestone_01 script:  
-`cd ~/*single_arm code directory*`
+`cd ~/*milestone_1 code directory*`
 
-`python single_arm_well_building.py`
+`python milestone_1.py`
