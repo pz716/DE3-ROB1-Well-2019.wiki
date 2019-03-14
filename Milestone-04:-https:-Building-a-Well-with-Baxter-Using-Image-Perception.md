@@ -53,16 +53,9 @@ $ rosrun baxter_tools camera_control.py -o left_hand_camera
 
 **Note: If it keeps on failing, try the following:**
 * Close ALL cameras and then open the desired one.
-* Make sure that you have setup the environment via Baxter.sh: 
-```
-$ cd ~/grasping_ws
-$ ./baxter.sh
-```
+* Make sure that you have setup the environment via Baxter.sh: `$ cd ~/grasping_ws` then `$ ./baxter.sh`
 * Check that the Ethernet cable is connected to both Baxter and the Laptop.
-* Check that the camera image topic exists:
-```
-$ rostopic list
-```
+* Check that the camera image topic exists: `$ rostopic list`
 
 ### Camera Not Working on Simulator
 If you try to open the camera feed without the physical robot, you might experience a *time-out error* . The topic exists and the cameras are defined in the URDF files, but what does it not work? That is because the cameras are not connected (robot DENIRO is not connected to the laptop) and the terminal shows a time-out error after trying several times to connect to the physical cameras. 
