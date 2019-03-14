@@ -10,7 +10,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 
 ## Contents
 ### 01 Setting Up Workstation
-**Setting up Gazebo
+**Setting up Gazebo  
 **Setting up DE NIRO
 
 ### 02 Milestones
@@ -41,12 +41,10 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 
 ### 04 Project Specifications and Requirements
 
-### 05 Trials and Errors - Working with Franka Emika Panda
-**Trial 01 - Using MoveIt with the RViz & Gazebo Implementation** -------- Pilar
->- [ ] Failure when executing the RViz trajectory in Gazebo
+### 05 Attempts with Franka Emika Panda
+>Failure when executing the RViz trajectory in Gazebo ----- Pilar  
+>[[Redundancy Reduction & Pseudoinverse Jacobian| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Redundancy-Reduction-&-Pseudoinverse-Jacobian]]
 
-**Trial 02 - New IK Python Code**
->- [ ] [[Redundancy Reduction & Pseudoinverse Jacobian| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Redundancy-Reduction-&-Pseudoinverse-Jacobian]]
 ---
 ## The Team
 - Hugo Hasted
