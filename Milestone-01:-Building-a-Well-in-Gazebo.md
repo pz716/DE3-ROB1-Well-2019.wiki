@@ -9,9 +9,12 @@ Uses DE NIRO in Gazebo Simulator to build a well structure with a single arm.
 
 # Execution
 Launch DE NIRO robot model in Gazebo in ROS:  
-`roslaunch baxter_gazebo baxter_world.launch`
+```
+roslaunch baxter_gazebo baxter_world.launch
+```
 
 Run the milestone_01 script:  
-`cd ~/*milestone_1 code directory*`
-
-`python milestone_1.py`
+```
+cd ~/milestone_1 code directory
+python milestone_1.py
+```
