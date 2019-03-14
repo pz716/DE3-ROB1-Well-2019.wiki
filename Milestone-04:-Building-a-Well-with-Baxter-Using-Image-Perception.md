@@ -29,8 +29,8 @@ Run the milestone_04 script:
 
 `python milestone_4.py`
 
-***
 # Troubleshooting
+***
 ## Camera Not Working on Physical Robot
 If the camera node is not publishing any images, it is likely that publishing has stopped due to bandwidth error. Due to the bandwidth limits of the physical robot, only a maximum of 2 cameras can be open at a time. The cameras that are open by default are the right and left-hand cameras. 
 
@@ -66,7 +66,7 @@ $ rosrun baxter_tools camera_control.py -o left_hand_camera
 * Check that the Ethernet cable is connected to both Baxter and the Laptop.
 * Check that the camera image topic exists: `$ rostopic list`
 
-
+***
 ## Camera Not Working on Simulator
 If you try to open the camera feed without the physical robot, you might experience a **time-out error**. The topic exists and the cameras are defined in the URDF files, but what does it not work? That is because the cameras are not connected (robot DENIRO is not connected to the laptop) and the terminal shows a time-out error after trying several times to connect to the physical cameras. 
 
