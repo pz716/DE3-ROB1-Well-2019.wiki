@@ -10,8 +10,8 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 
 ## Contents
 ### 01 Setting Up Workstation
-**Setting up Gazebo  
-**Setting up DE NIRO
+[[Setting up Gazebo|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-Up-Gazebo]]  
+[[Setting up DE NIRO|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-up-Deniro]]  
 
 ### 02 Milestones
 **[[Milestone 01 - Building a Well in Gazebo| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Building-a-Well-in-Gazebo]]**
