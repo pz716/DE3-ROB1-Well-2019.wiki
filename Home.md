@@ -52,7 +52,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 - Omer Quads
 - Richard Rui Zhang
 - Pilar Zhang Qiu
-
+***
 ## Useful Resources and Bibliography
 ### GitHub and Git
 * https://guides.github.com
