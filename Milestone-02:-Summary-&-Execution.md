@@ -7,7 +7,7 @@ Green steps of the process are additions from the previous milestone.
 
 # Execution
 Set up Baxter (use guide from section 1): 
-(Hyperlink to setting up Baxter)
+[[Setting up Deniro| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-up-Deniro]]
 
 Run the milestone_02 script:  
 `cd ~/*milestone_2 code directory*`
