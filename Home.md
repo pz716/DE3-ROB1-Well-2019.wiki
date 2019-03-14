@@ -3,10 +3,10 @@ Welcome to our team's wiki!
 
 ## About the Project
 DE NIRO is a Baxter robot which belongs to the Design Engineering department at Imperial College London. This repository contains the code and documentation required to understand how to do the following:
-1. Build a well with DE NIRO using a single arm in Gazebo.
-2. Build a well with DE NIRO using a single arm.
-3. Build a well with DE NIRO using two arms.
-4. Build a well with DE NIRO using image perception.
+1. Building a Well in Gazebo
+2. Building a Well with Baxter
+3. Building a Well with Baxter Using Dual Arms
+4. Building a Well Using Image Perception
 
 ## Contents
 ### 01 Setting Up Workstation
@@ -14,7 +14,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 **Setting up DE NIRO
 
 ### 02 Milestones
-**[[Milestone 01 - Building a Well in Gazebo| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Summary-&-Execution]]**
+**[[Milestone 01 - Building a Well in Gazebo| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-01:-Building-a-Well-in-Gazebo]]**
 >[[Pick and Place| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Pick-and-Place]]  
 >[[Spawning Models| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Spawning-Models]]  
 >Gripper Settings-------- Pilar  
