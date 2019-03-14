@@ -1,3 +1,9 @@
+# Index
+* Summary
+* Video
+* Execution
+* Troubleshooting
+
 # Summary
 Uses DE NIRO robot to build a well structure with a single arm using image recognition.
 **NOTE: This code only works on the real robot**
@@ -21,8 +27,9 @@ Run the milestone_04 script:
 
 `python milestone_4.py`
 
-# TROUBLESHOOTING
-### Camera Not Working on Physical Robot
+***
+# Troubleshooting
+## Camera Not Working on Physical Robot
 If the camera node is not publishing any images, it is likely that publishing has stopped due to bandwidth error. Due to the bandwidth limits of the physical robot, only a maximum of 2 cameras can be open at a time. The cameras that are open by default are the right and left-hand cameras. 
 
 To fix this, first print the list of cameras available by running the following command in the terminal:
@@ -57,10 +64,12 @@ $ rosrun baxter_tools camera_control.py -o left_hand_camera
 * Check that the Ethernet cable is connected to both Baxter and the Laptop.
 * Check that the camera image topic exists: `$ rostopic list`
 
-### Camera Not Working on Simulator
+
+## Camera Not Working on Simulator
 If you try to open the camera feed without the physical robot, you might experience a **time-out error**. The topic exists and the cameras are defined in the URDF files, but what does it not work? That is because the cameras are not connected (robot DENIRO is not connected to the laptop) and the terminal shows a time-out error after trying several times to connect to the physical cameras. 
 
 Conclusion: Connect robot DENIRO to the laptop and [run the cameras](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Opening-the-Camera-Feed-in-DENIRO) as usual.
 
-### Removing the Gripper from the Camera Image -------- Oli
-### Failure to Run Image Recognition on Camera Image-------- Oli
+
+## Removing the Gripper from the Camera Image -------- Oli
+## Failure to Run Image Recognition on Camera Image-------- Oli
