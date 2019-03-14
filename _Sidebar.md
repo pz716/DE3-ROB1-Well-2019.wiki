@@ -31,4 +31,5 @@
 >[[Image Analysis|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Image-Analysis]]  
 
 ### Additional Research
+[[Issues with Franka Panda|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Failure-Running-Panda-in-Gazebo]]
 [[Redundancy Reduction|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Redundancy-Reduction]]
