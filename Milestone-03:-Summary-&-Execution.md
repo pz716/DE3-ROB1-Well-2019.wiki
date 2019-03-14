@@ -7,11 +7,13 @@ Uses DE NIRO robot to build a well structure with a dual arms.
 
 # Execution
 Set up Baxter (use guide from section 1): 
+
 (Hyperlink to setting up Baxter)
 
 Launch DE NIRO robot model in Gazebo in ROS:
 `roslaunch baxter_gazebo baxter_world.launch`
 
 Run the milestone_03 script:
+
 `cd ~/*dual_arm code directory*`
 `python dual_arm.py`
