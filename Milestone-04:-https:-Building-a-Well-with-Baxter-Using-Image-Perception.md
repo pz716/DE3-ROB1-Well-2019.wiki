@@ -8,6 +8,7 @@ In the gazebo simulation the bricks were spawned in the same location for Baxter
 
 # Video
 Click the image below to watch the milestone 4 video montage video on YouTube.
+
 [![click here to watch the milestone 4 video montage](https://img.youtube.com/vi/lVGkvw3wb2Y/maxresdefault.jpg)](https://youtu.be/lVGkvw3wb2Y)
 
 # Execution
@@ -21,13 +22,52 @@ Run the milestone_04 script:
 `python milestone_4.py`
 
 # TROUBLESHOOTING
-### Camera Not Working on Physical Robot -------- Pilar
-If the camera node is not publishing any images, it is likely that publishing has stopped due to bandwidth error. To fix this:
-Shut down all the cameras:  
-`code`  
-Reopen the cameras you want (just the left arm in this case):  
-`code`
+### Camera Not Working on Physical Robot
+If the camera node is not publishing any images, it is likely that publishing has stopped due to bandwidth error. Due to the bandwidth limits of the physical robot, only a maximum of 2 cameras can be open at a time. The cameras that are open by default are the right and left-hand cameras. 
 
-### Camera Not Working on Simulator -------- Pilar
+To fix this, first print the list of cameras available by running the following command in the terminal:
+
+```
+$ rosrun baxter_tools camera_control.py -l
+```
+
+You should see something similar to:
+
+```
+head_camera  -  (open)
+right_hand_camera  -  (open)
+```
+
+Let's say we want to access the left_hand_camera. As we can only have 2 cameras open at a time, we will have to close one of the open cameras (e.g. head_camera):
+
+```
+$ rosrun baxter_tools camera_control.py -c head_camera
+```
+
+Reopen the camera you want (just the left arm in this case):  
+
+```
+$ rosrun baxter_tools camera_control.py -o left_hand_camera
+```
+
+
+**Note: If it keeps on failing, try the following:**
+* Close ALL cameras and then open the desired one.
+* Make sure that you have setup the environment via Baxter.sh: 
+```
+$ cd ~/grasping_ws
+$ ./baxter.sh
+```
+* Check that the Ethernet cable is connected to both Baxter and the Laptop.
+* Check that the camera image topic exists:
+```
+$ rostopic list
+```
+
+### Camera Not Working on Simulator
+If you try to open the camera feed without the physical robot, you might experience a *time-out error* . The topic exists and the cameras are defined in the URDF files, but what does it not work? That is because the cameras are not connected (robot DENIRO is not connected to the laptop) and the terminal shows a time-out error after trying several times to connect to the physical cameras. 
+
+Conclusion: Connect robot DENIRO to the laptop and [run the cameras](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Opening-the-Camera-Feed-in-DENIRO) as usual.
+
 ### Removing the Gripper from the Camera Image -------- Oli
 ### Failure to Run Image Recognition on Camera Image-------- Oli
