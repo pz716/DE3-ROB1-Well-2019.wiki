@@ -13,7 +13,7 @@
 
 **[[Milestone 02|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-02:-Building-a-Well-with-Baxter]]**  
 >[[Single Arm Well Structure|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Single-Arm]]  
->[[Inverse Kinematics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Inverse-Kinematics]]  
+>[[Inverse Kinematics|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Inverse-Kinematics-and-Redundancy-Reduction]]  
 >[[Quaternion|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Quaternion]]  
 >[[Redundancy Reduction|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Redundancy-Reduction]]  
 >[[Overshooting|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Solving-Overshooting]]  
