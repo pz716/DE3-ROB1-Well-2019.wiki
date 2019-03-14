@@ -18,6 +18,7 @@ Set up Baxter (use guide from section 1):
 
 Run the milestone_03 script:
 
-`cd ~/*milestone_3 code directory*`
-
-`python milestone_3.py`
+```
+cd ~/milestone_3 code directory
+python milestone_3.py
+```
