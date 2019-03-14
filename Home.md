@@ -7,6 +7,7 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 3. Building a Well with Baxter Using Dual Arms
 4. Building a Well Using Image Perception
 
+
 ## Contents
 ### 01 Setting Up Workstation
 [[Setting up Gazebo|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-Up-Gazebo]]  
