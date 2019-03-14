@@ -34,7 +34,8 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 >[[Well Structure for Dual Arms| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Well-Structure-for-Dual-Arm]]  
 
 **[[Milestone 04 - Building a Well Using Image Perception| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-https:-Building-a-Well-with-Baxter-Using-Image-Perception]]**
->Setting Up the Camera -------- Pilar  
+>[[Camera Settings in Baxter|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Understanding-the-Camera-Settings-in-Baxter]]  
+>[[Opening the Camera Feed|https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Opening-the-Camera-Feed-in-DENIRO]]  
 >[[Taking a Photo Using Baxter Cameras| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Taking-a-Picture-Using-Baxter-Cameras]]  
 >[[Image Analysis| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Image-Analysis]]  
 
@@ -69,7 +70,7 @@ Structuring large Python projects
 
 ### Writing Code: Python Conventions & Documentation
 * Overall guide to documentation in Python http://docs.python-guide.org/en/latest/writing/documentation/
-* The PEP8 on writing your code keeping to convention (supported by PyCharm): https://www.python.org/dev/peps/pep-0008/
+* The PEP8 on writing your code keeping to the convention (supported by PyCharm): https://www.python.org/dev/peps/pep-0008/
 * The PEP257 on documenting your code:  https://www.python.org/dev/peps/pep-0257/
 * Handling errors with exceptions and raising errors: https://docs.python.org/2/tutorial/errors.html
 
@@ -81,7 +82,7 @@ Structuring large Python projects
 * ``pyclean .`` will clean the current directory of \_pycache_ and .pyc
 
 ### Getting Started with ROS
-To 'get started' with learning ros, you may find doing the following helps you to understand ROS better:
+To 'get started' with learning ROS, you may find doing the following helps you to understand ROS better:
 #. In your home directory, ensure you have set up a `complete catkin workspace`_.
 #. Within that workspace, `create a catkin package`_.
 .. _`complete catkin workspace`: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
