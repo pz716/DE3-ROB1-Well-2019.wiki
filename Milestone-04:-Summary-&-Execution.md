@@ -10,7 +10,7 @@ In the gazebo simulation the bricks were spawned in the same location for Baxter
 
 # Execution
 Set up Baxter (use guide from section 1): 
-(Hyperlink to setting up Baxter)
+[[Setting up Deniro| https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Setting-up-Deniro]]
 
 Run the milestone_04 script: 
 
