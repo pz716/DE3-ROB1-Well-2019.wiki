@@ -43,5 +43,6 @@ Due to the bandwidth limits of the physical robot, only a maximum of 2 cameras c
 $ rosrun image_view image_view image:=/cameras/left_hand_camera/image
 ```
 ![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/livefeed2.png)
+Figure 1. Left-hand camera feed in the Virtual Machine
 
 Note: If you want to open the live feed of another camera, just replace the topic `cameras/left_hand_camera/image` with the topic name of another camera (e.g. `cameras/head_camera/image`) and make sure that the new [camera is open](https://github.com/pz716/DE3-ROB1-Well-2019/wiki/Milestone-04:-https:-Building-a-Well-with-Baxter-Using-Image-Perception).
