@@ -1,3 +1,7 @@
+# Index
+* Summary
+* Execution
+
 # Summary
 Uses DE NIRO robot to build a well structure with a single arm.
 
