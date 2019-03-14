@@ -16,4 +16,5 @@ Launch DE NIRO robot model in Gazebo in ROS:
 Run the milestone_03 script:
 
 `cd ~/*dual_arm code directory*`
+
 `python dual_arm.py`
