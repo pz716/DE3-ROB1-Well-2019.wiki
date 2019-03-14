@@ -1,3 +1,8 @@
+# Index
+* Summary
+* Video
+* Execution
+
 # Summary
 Uses DE NIRO robot to build a well structure with a dual arms.
 
