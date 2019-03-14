@@ -1,4 +1,3 @@
-# Setting up DENIRO 
 ## Downloading Scripts and Installing Packages 
 Before running a simulation, some settings on the virtual machine need to be changed. In VMWare Workstation go to Settings and then Display and turn on 3D acceleration. You'll only need to do this once.
 
