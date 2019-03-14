@@ -56,5 +56,36 @@ DE NIRO is a Baxter robot which belongs to the Design Engineering department at 
 - Pilar Zhang Qiu
 
 ## Useful Resources
+### GitHub and Git
+* https://guides.github.com
+* Git basics: https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
+* The super simple beginners guide to Git: http://rogerdudler.github.io/git-guide/
+* Understanding the workflow of git version control: https://www.git-tower.com/learn/cheat-sheets/vcs-workflow
+* Guidance to git commands you may need in the command line: https://www.git-tower.com/blog/git-cheat-sheet/
+
+### Python
+Structuring large Python projects
+* Python documentation on what package, module, script are: https://docs.python.org/3/tutorial/modules.html
+* Simple example of this structure and how it is documented: https://github.com/brandon-rhodes/sphinx-tutorial/blob/master/triangle-project/trianglelib
+
+### Writing Code: Python Conventions & Documentation
+* Overall guide to documentation in Python http://docs.python-guide.org/en/latest/writing/documentation/
+* The PEP8 on writing your code keeping to convention (supported by PyCharm): https://www.python.org/dev/peps/pep-0008/
+* The PEP257 on documenting your code:  https://www.python.org/dev/peps/pep-0257/
+* Handling errors with exceptions and raising errors: https://docs.python.org/2/tutorial/errors.html
+
+### Differences between Python 2 and Python 3
+* http://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html
+* Porting code from Python 2 to Python 3: https://docs.python.org/3/howto/pyporting.html
+
+### Python commands
+* ``pyclean .`` will clean the current directory of \_pycache_ and .pyc
+
+### Getting Started with ROS
+To 'get started' with learning ros, you may find doing the following helps you to understand ROS better:
+#. In your home directory, ensure you have set up a `complete catkin workspace`_.
+#. Within that workspace, `create a catkin package`_.
+.. _`complete catkin workspace`: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+.. _`create a catkin package`: http://wiki.ros.org/ROS/Tutorials/CreatingPackage
 
 ## Bibliography
