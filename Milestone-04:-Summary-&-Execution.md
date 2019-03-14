@@ -12,5 +12,8 @@ In the gazebo simulation the bricks were spawned in the same location for Baxter
 Set up Baxter (use guide from section 1): 
 (Hyperlink to setting up Baxter)
 
-Run the milestone_04 script:  
+Run the milestone_04 script: 
+
+`cd ~/*milestone_4 code directory* `
+
 `python milestone_4.py`
