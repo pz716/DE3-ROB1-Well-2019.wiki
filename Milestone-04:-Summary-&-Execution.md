@@ -17,3 +17,9 @@ Run the milestone_04 script:
 `cd ~/*milestone_4 code directory* `
 
 `python milestone_4.py`
+
+# TROUBLESHOOTING
+### Camera Not Working on Physical Robot -------- Pilar
+### Camera Not Working on Simulator -------- Pilar
+### Removing the Gripper from the Camera Image -------- Oli
+### Failure to Run Image Recognition on Camera Image-------- Oli
