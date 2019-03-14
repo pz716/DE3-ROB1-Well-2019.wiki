@@ -80,9 +80,9 @@ When taking an image with Baxter's arm cameras, the grippers area within the pho
 
 Our code crops the image with the default camera resolution and with the grippers on width setting '4' and whilst being fully open. If any of these conditions change, the cropping will need adjusting. 
 
-![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%recognitionpper%20out.PNG)
+![octocat](https://github.com/pz716/DE3-ROB1-Well-2019/blob/master/Wiki%20Images/gripper%20out.PNG)
 
 ***
 ## Failure to Run Image Recognition on Camera Image
 
-If the image recognitions fails to run this is most likely due to an image with poor lighting that has large gradients. This takes a lot of computational power and can eventually time out, returning an error. 
+If the image recognition fails to run this is most likely due to an image with poor lighting that has large gradients. This takes a lot of computational power and can eventually time out, returning an error. 
